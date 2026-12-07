@@ -20,7 +20,7 @@ FROM app-runtime AS worker
 # docker-compose.override.yml intentionally shares the host CODEX_HOME so
 # sessions survive worker recreates. Keep the CLI schema compatible with the
 # host cache and configured model. Update this pin alongside the host CLI.
-ARG CODEX_VERSION=0.171.0
+ARG CODEX_VERSION=0.174.0
 ARG DOTNET_CHANNELS="10.0 11.0"
 ENV DOTNET_ROOT=/usr/share/dotnet
 ENV PATH=$PATH:/usr/share/dotnet
